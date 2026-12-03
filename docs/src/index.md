@@ -345,12 +345,12 @@ end
 - GOME-2 Level 1B
 - HIRS Level 1B
 - IASI Level 1C
+- IASI Level 1C Principal Component Scores
 - IASI Level 2 Combined Sounding
 - MHS Level 1B 
 
 ### Formats not yet supported
 - AVHRR Level 1B
-- IASI Level 1C Principal Component Scores
 
 ### Reference documents 
 - [EPS Generic Product Format Specification](https://user.eumetsat.int/s3/eup-strapi-media/pdf_gen_pfs_13e3f0feb7.pdf)
