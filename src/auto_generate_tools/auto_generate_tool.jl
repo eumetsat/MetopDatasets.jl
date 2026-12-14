@@ -42,7 +42,7 @@ function _get_csv_description(row)::AbstractString
     if ismissing(row.DESCRIPTION)
         return ""
     end
-    return row.DESCRIPTION
+    return String(row.DESCRIPTION)
 end
 
 function _get_csv_scale_factor(row)

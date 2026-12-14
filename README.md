@@ -19,12 +19,12 @@ Only a subset of the METOP native formats are supported currently but we are con
 - GOME-2 Level 1B
 - HIRS Level 1B
 - IASI Level 1C
+- IASI Level 1C Principal Component Scores
 - IASI Level 2 Combined Sounding
 - MHS Level 1B 
 
 ### Formats not yet supported
 - AVHRR Level 1B
-- IASI Level 1C Principal Component Scores
 
 
 ## Copyright and License
